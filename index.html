@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canlı Finans | Anlık Döviz ve Altın</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #fcfcfc; }
+        .elegant-card { background: white; border: 1px solid #eee; transition: all 0.3s; }
+        .elegant-card:hover { box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+    </style>
+</head>
+<body>
+    <nav class="p-6 border-b bg-white"><h1 class="text-xl font-bold text-center">CANLI FİNANS</h1></nav>
+    
+    <div class="container mx-auto px-4 py-10">
+        <div id="price-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="elegant-card p-6 rounded-xl text-center">
+                <p class="text-gray-400 text-xs uppercase">Dolar</p>
+                <h2 id="usd-price" class="text-2xl font-light mt-2">Yükleniyor...</h2>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // İleride buraya gerçek API bağlantısını ekleyeceğiz
+        document.getElementById('usd-price').innerText = "31.45 ₺";
+    </script>
+</body>
+</html>
